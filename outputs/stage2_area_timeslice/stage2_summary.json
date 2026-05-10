@@ -1,0 +1,29 @@
+{
+  "raw_observations": 2999336,
+  "dedup_observations": 2309941,
+  "removed_duplicates": 689395,
+  "device_count": 694,
+  "area_count": 146,
+  "business_scene_counts": {
+    "值机岛/办票区": 214,
+    "行李转盘": 190,
+    "其他/未识别": 104,
+    "安检": 45,
+    "登机口": 45,
+    "走道/通道": 40,
+    "到达": 38,
+    "中转": 12,
+    "柜台": 6
+  },
+  "terminal_counts": {
+    "T2": 393,
+    "T1": 177,
+    "UNKNOWN": 84,
+    "UNKNOWN_GATE_AREA": 34,
+    "S1": 6
+  },
+  "timeslice_5min_rows": 41835,
+  "timeslice_15min_rows": 14053,
+  "time_min": "2026-04-25 23:54:17",
+  "time_max": "2026-04-26 23:59:59"
+}

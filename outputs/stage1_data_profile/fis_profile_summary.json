@@ -1,0 +1,85 @@
+{
+  "row_count": 149040,
+  "message_time_min": "2026-04-26 00:00:00",
+  "message_time_max": "2026-04-26 23:59:56",
+  "flight_scheduled_datetime_min": "2026-04-25 00:25:00",
+  "flight_scheduled_datetime_max": "2026-05-02 23:55:00",
+  "message_types": {
+    "FLIGHTINFO": 149040
+  },
+  "operation_modes": {
+    "MOD": 142608,
+    "NEW": 6217,
+    "DEL": 215
+  },
+  "directions": {
+    "A": 41057,
+    "D": 107983
+  },
+  "terminals_top": [
+    [
+      "T2",
+      83056
+    ],
+    [
+      "T1",
+      65767
+    ],
+    [
+      "",
+      215
+    ],
+    [
+      "W",
+      2
+    ]
+  ],
+  "scheduled_dates_top": [
+    [
+      "2026-04-26",
+      112046
+    ],
+    [
+      "2026-04-27",
+      22047
+    ],
+    [
+      "2026-04-29",
+      4852
+    ],
+    [
+      "2026-04-28",
+      4805
+    ],
+    [
+      "2026-05-02",
+      4145
+    ],
+    [
+      "2026-04-25",
+      1022
+    ],
+    [
+      "2026-04-30",
+      122
+    ],
+    [
+      "2026-05-01",
+      1
+    ]
+  ],
+  "unique_flight_keys": 8668,
+  "messages_per_flight_key_p50": 3,
+  "messages_per_flight_key_p95": 102,
+  "messages_per_flight_key_max": 335,
+  "resource_messages": 148825,
+  "loaddata_messages": 58808,
+  "passenger_field_non_null_counts": {
+    "TotalPassengers": 9984,
+    "BaggageNumber": 8675,
+    "BaggageWeight": 8837,
+    "CheckInPassengerCount": 46719,
+    "SecurityCheckPassengerCount": 22069,
+    "OnboardPassengerCount": 2288
+  }
+}

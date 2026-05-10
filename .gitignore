@@ -1,0 +1,25 @@
+# 原始 CSV 超过 GitHub 单文件约 100MB 限制，请勿提交；本地放置后运行 scripts/
+raw_data/*.csv
+
+# Parquet 体积大且可由流水线再生；若需提交某一明细请改用 Git LFS 或发 Release 附件
+*.parquet
+
+# 脚本默认输出目录（与 outputs/ 交付拷贝二选一即可）
+stage1_outputs/
+stage2_outputs/
+stage3_outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.Python
+
+# 工具
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

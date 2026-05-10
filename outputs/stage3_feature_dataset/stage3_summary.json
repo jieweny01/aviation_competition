@@ -1,0 +1,20 @@
+{
+  "flight_snapshot_rows": 8668,
+  "flight_5min_rows": 2841,
+  "flight_15min_rows": 1126,
+  "model_5min_rows": 41835,
+  "model_15min_rows": 14053,
+  "snapshot_terminal_counts": {
+    "T2": 4810,
+    "T1": 3842,
+    "UNKNOWN": 16
+  },
+  "snapshot_direction_counts": {
+    "A": 4384,
+    "D": 4284
+  },
+  "snapshot_time_min": "2026-04-25 00:25:00",
+  "snapshot_time_max": "2026-05-02 23:55:00",
+  "model_5min_time_min": "2026-04-25 23:50:00",
+  "model_5min_time_max": "2026-04-26 23:55:00"
+}

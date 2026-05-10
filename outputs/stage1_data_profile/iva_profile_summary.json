@@ -1,0 +1,130 @@
+{
+  "row_count": 60470,
+  "observation_count": 2999336,
+  "message_time_min": "2026-04-26 00:00:01",
+  "message_time_max": "2026-04-26 23:59:59",
+  "write_time_min": "2026-04-25 23:54:17",
+  "write_time_max": "2026-04-26 23:59:59",
+  "message_types": {
+    "POPDENSITY": 60470
+  },
+  "operation_modes": {
+    "NEW": 59607,
+    "MOD": 863
+  },
+  "sources": {
+    "PVGCCTV": 59607,
+    "PVGAB": 863
+  },
+  "unique_devices": 694,
+  "unique_device_write": 2309941,
+  "duplicate_device_write": 689395,
+  "duplicate_device_write_rate_pct": 22.9849,
+  "terminal_counts_top": [
+    [
+      "",
+      2980350
+    ],
+    [
+      "T2",
+      12082
+    ],
+    [
+      "S1",
+      5178
+    ],
+    [
+      "T1",
+      1726
+    ]
+  ],
+  "area_counts_top": [
+    [
+      "",
+      2980350
+    ],
+    [
+      "S1中转机检区2",
+      1726
+    ],
+    [
+      "S1国内转国际",
+      863
+    ],
+    [
+      "T2入境查验四区",
+      863
+    ],
+    [
+      "T2入境查验一区",
+      863
+    ],
+    [
+      "T2入境查验二区",
+      863
+    ],
+    [
+      "S1中转机检区1",
+      863
+    ],
+    [
+      "T2入境机检抽查区",
+      863
+    ],
+    [
+      "T1出境申报",
+      863
+    ],
+    [
+      "T2入境3、4通道",
+      863
+    ]
+  ],
+  "scene_guess_counts": [
+    [
+      "值机岛/办票区",
+      1391822
+    ],
+    [
+      "行李转盘",
+      882590
+    ],
+    [
+      "安检",
+      227455
+    ],
+    [
+      "登机口",
+      143986
+    ],
+    [
+      "其他/未识别",
+      134883
+    ],
+    [
+      "到达",
+      121233
+    ],
+    [
+      "中转",
+      56429
+    ],
+    [
+      "柜台",
+      26777
+    ],
+    [
+      "走道/通道",
+      14161
+    ]
+  ],
+  "obs_per_message_mean": 49.6,
+  "obs_per_message_median": 50.0,
+  "actual_num_mean": 2.9789,
+  "actual_num_median": 0,
+  "actual_num_p95": 17,
+  "actual_num_max": 141,
+  "actual_num_zero_rate_pct": 59.8261,
+  "terminal_missing_pct": 99.367,
+  "area_missing_pct": 99.367
+}
